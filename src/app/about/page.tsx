@@ -75,7 +75,7 @@ export default function About() {
                 </div>
                 <h3 className="text-2xl font-black text-white mb-4">TRANSPARENT COMMUNICATION</h3>
                 <p className="text-blue-100 font-medium">
-                  You'll always know what we're working on and why
+                  You&apos;ll always know what we&apos;re working on and why
                 </p>
               </Card>
             </ScrollReveal>
@@ -140,7 +140,7 @@ export default function About() {
                   </p>
                   <p className="text-lg font-medium text-blue-100 mb-6">
                     Abhishek brings a unique combination of research expertise and analytical thinking 
-                    to StrateGen's strategic approach. His methodology centers on creating detailed, 
+                    to StrateGen&apos;s strategic approach. His methodology centers on creating detailed, 
                     data-driven strategies, continuously monitoring their performance, and making 
                     precise adjustments to ensure optimal results.
                   </p>

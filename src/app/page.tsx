@@ -4,7 +4,6 @@ import Card from "@/components/Card";
 import TypingText from "@/components/TypingText";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import ScrollReveal from "@/components/ScrollReveal";
-import TestimonialCarousel from "@/components/TestimonialCarousel";
 
 export default function Home() {
   return (
@@ -391,7 +390,7 @@ export default function Home() {
           
           <ScrollReveal delay={200}>
             <p className="text-xl font-bold mb-12 max-w-2xl mx-auto">
-              Let's discuss how data-driven digital solutions can transform your business.
+              Let&apos;s discuss how data-driven digital solutions can transform your business.
             </p>
           </ScrollReveal>
           

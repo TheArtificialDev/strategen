@@ -90,7 +90,7 @@ const Navigation: React.FC = () => {
       <nav className="md:hidden fixed top-4 left-1/2 transform -translate-x-1/2 z-50 px-4 w-full max-w-xs">
         <div className="px-3 py-5 w-full">
           <div className="grid grid-cols-2 gap-2">
-            {navItems.map((item, index) => (
+            {navItems.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}

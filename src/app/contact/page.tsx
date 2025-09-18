@@ -87,7 +87,7 @@ export default function Contact() {
           <ScrollReveal delay={200}>
             <p className="text-xl md:text-2xl font-bold mb-8 max-w-3xl mx-auto">
               Ready to transform your business with data-driven digital solutions? 
-              Let's discuss how StrateGen can help you dominate your market.
+              Let&apos;s discuss how StrateGen can help you dominate your market.
             </p>
           </ScrollReveal>
           
@@ -147,7 +147,7 @@ export default function Contact() {
               <ScrollReveal>
                 <div className="text-center mb-8">
                   <h2 className="text-3xl md:text-4xl font-black text-black mb-4">
-                    LET'S START YOUR <span className="text-blue-600">TRANSFORMATION</span>
+                    LET&apos;S START YOUR <span className="text-blue-600">TRANSFORMATION</span>
                   </h2>
                   <p className="text-lg font-medium text-gray-700">
                     Fill out the form below and our team will get back to you with a custom strategy proposal.

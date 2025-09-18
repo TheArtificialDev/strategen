@@ -25,7 +25,7 @@ export default function Research() {
                     COMING <span className="text-black">SOON</span>
                   </h2>
                   <p className="text-xl font-bold text-blue-100 mb-8">
-                    We're preparing comprehensive research reports and market insights 
+                    We&apos;re preparing comprehensive research reports and market insights 
                     that will help shape your strategic decisions.
                   </p>
                 </div>
