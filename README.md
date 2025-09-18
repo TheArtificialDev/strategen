@@ -1,6 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StrateGen - Data-Driven Digital Solutions
 
-## Getting Started
+A modern, responsive website built with Next.js 15 and TypeScript, featuring a neobrutalism design aesthetic with blue/black/white color scheme.
+
+## 🌐 Live Website
+Visit us at: **[strategen.in](https://strategen.in)**
+
+## 📞 Contact Information
+- **Email**: abhishek@strategen.in
+- **Phone**: +91 6362616467
+- **Website**: strategen.in
+
+## 🚀 Services
+- Complete Website Development
+- Competitor & Industry Analysis
+- Full-Stack Automations
+- Digital Foundation Setup
+
+## 💻 Getting Started
 
 First, run the development server:
 
@@ -10,24 +26,27 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3005](http://localhost:3005) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏗️ Built With
+- **Next.js 15** - React framework with App Router
+- **TypeScript** - Type-safe JavaScript
+- **Tailwind CSS** - Utility-first CSS framework
+- **Neobrutalism Design** - Bold, striking visual aesthetic
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
+- `/src/app` - Next.js app router pages
+- `/src/components` - Reusable React components
+- `/public` - Static assets
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎨 Design Features
+- Responsive design for all screen sizes
+- Bold neobrutalism aesthetic
+- Animated components and interactions
+- Blue (#0066ff), black, and white color scheme
+- Typography optimized for readability
 
 ## Deploy on Vercel
 
